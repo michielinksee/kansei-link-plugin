@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kansei-link": {
+      "command": "npx",
+      "args": ["-y", "@kansei-link/mcp-server"]
+    }
+  }
+}

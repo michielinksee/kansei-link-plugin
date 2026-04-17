@@ -1,0 +1,20 @@
+{
+  "name": "kansei-link",
+  "description": "Discover and integrate 301 SaaS/API services (Japanese + global) with trust scores, auth guides, and pitfall warnings. Auto-invoked skill triggers on SaaS-related intent — agents save 91-96% tokens vs web research for API exploration.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Synapse Arrows PTE. LTD.",
+    "url": "https://github.com/michielinksee"
+  },
+  "homepage": "https://github.com/michielinksee/kansei-link-plugin",
+  "repository": "https://github.com/michielinksee/kansei-link-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "saas-discovery",
+    "api-integration",
+    "japanese-saas",
+    "agent-economy",
+    "kansei-link"
+  ]
+}
